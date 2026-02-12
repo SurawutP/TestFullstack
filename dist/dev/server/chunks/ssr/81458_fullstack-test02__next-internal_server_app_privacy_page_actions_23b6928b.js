@@ -1,0 +1,7 @@
+module.exports = [
+"[project]/CascadeProjects/fullstack-test02/.next-internal/server/app/privacy/page/actions.js [app-rsc] (server actions loader, ecmascript)", ((__turbopack_context__, module, exports) => {
+
+}),
+];
+
+//# sourceMappingURL=81458_fullstack-test02__next-internal_server_app_privacy_page_actions_23b6928b.js.map
