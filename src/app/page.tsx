@@ -2,11 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import PageTransition from "@/components/PageTransition";
+import MobileFrame from "@/components/MobileFrame";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4">
-      <div className="relative w-full max-w-[440px] h-[956px] overflow-hidden rounded-3xl shadow-2xl bg-white">
+    <PageTransition>
+    <MobileFrame>
+      <div className="relative w-[440px] h-[956px] overflow-hidden rounded-3xl shadow-2xl bg-white">
         {/* Background resize image */}
         <div className="absolute inset-0">
           <Image
@@ -75,6 +78,7 @@ export default function Home() {
           </button>
         </Link>
       </div>
-    </div>
+    </MobileFrame>
+    </PageTransition>
   );
 }

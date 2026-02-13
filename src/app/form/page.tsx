@@ -4,6 +4,8 @@
 import Image from "next/image";
 import { useState, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
+import PageTransition from "@/components/PageTransition";
+import MobileFrame from "@/components/MobileFrame";
 
 const API_URL = "http://localhost:3001/api";
 
@@ -168,8 +170,9 @@ function FormContent() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4">
-      <div className="relative w-full max-w-[440px] h-[956px] overflow-hidden rounded-3xl shadow-2xl bg-white">
+    <PageTransition>
+    <MobileFrame>
+      <div className="relative w-[440px] h-[956px] overflow-hidden rounded-3xl shadow-2xl bg-white">
         {/* Background */}
         <div className="absolute inset-0">
           <Image
@@ -268,7 +271,7 @@ function FormContent() {
                 src="/images/label-email.png"
                 alt="อีเมล"
                 fill
-                className="object-contain"
+                className="object-contain object-left"
               />
             </div>
             <div className="relative w-[333px] h-[45px] -mt-2">
@@ -296,7 +299,7 @@ function FormContent() {
                 src="/images/label-phone.png"
                 alt="เบอร์โทรศัพท์"
                 fill
-                className="object-contain"
+                className="object-contain object-left"
               />
             </div>
             <div className="relative w-[333px] h-[45px] -mt-2">
@@ -357,7 +360,8 @@ function FormContent() {
           </span>
         </button>
       </div>
-    </div>
+    </MobileFrame>
+    </PageTransition>
   );
 }
 

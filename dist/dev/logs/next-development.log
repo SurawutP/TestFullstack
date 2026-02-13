@@ -1,22 +1,181 @@
-[00:00:01.878] Server  LOG     ✓ Ready in 1348ms
-[00:00:07.540] Server  LOG     ○ Compiling / ...
-[00:00:11.143] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:16.113] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:16.275] Browser WARN    Image with src "/images/image-top.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[00:00:02.325] Server  LOG     ✓ Ready in 1689ms
+[00:00:36.106] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:45.333] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:00:45.333] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:00:45.333] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:06:05.695] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:22.283] Server  LOG     ✓ Compiled in 1777ms
+[00:08:47.396] Server  LOG     ✓ Compiled in 616ms
+[00:09:03.494] Server  LOG     ✓ Compiled in 345ms
+[00:09:18.709] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:20.309] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:09:20.309] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:09:20.309] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:09:26.853] Server  LOG     ✓ Compiled in 361ms
+[00:09:35.535] Server  LOG     ✓ Compiled in 224ms
+[00:09:45.637] Server  LOG     ✓ Compiled in 167ms
+[00:09:49.175] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:52.904] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:09:52.904] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:09:52.904] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:10:07.637] Server  LOG     ✓ Compiled in 329ms
+[00:10:07.749] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:08.290] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:11.168] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:11.337] Browser WARN    Image with src "/images/image-top.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
 Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:03:00.396] Server  LOG     ✓ Compiled in 597ms
-[00:04:00.866] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:00.975] Browser WARN    Image with src "/images/logo-small.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[00:10:11.337] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:11.337] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:12.284] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:12.284] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:24.541] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:24.694] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:24.694] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:25.287] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:25.287] Browser ERROR   ./CascadeProjects/fullstack-test02/src/app/form/page.tsx:362:6
+Parsing ecmascript source code failed
+  360 |       </div>
+  361 |     </div>
+> 362 |     </PageTransition>
+      |      ^^^^^^^^^^^^^^^^
+  363 |   );
+  364 | }
+  365 |
+
+Unterminated regexp literal
+[00:10:29.186] Server  LOG     ✓ Compiled in 301ms
+[00:10:31.909] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:10:31.909] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:10:31.909] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:15:50.296] Server  LOG     ✓ Compiled in 642ms
+[00:16:04.106] Server  LOG     ✓ Compiled in 1345ms
+[00:16:57.295] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:58.508] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:16:58.509] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:16:58.509] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:16:58.640] Browser WARN    Image with src "/images/star-winny.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
 Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:04:52.762] Server  LOG     ✓ Compiled in 324ms
-[00:05:00.188] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:05:00.294] Browser WARN    Image with src "/images/image-top.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[00:16:59.506] Browser WARN    Image with src "/images/star-almond.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
 Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:05:16.005] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
-[00:05:16.005] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
-[00:05:16.006] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
-[00:05:49.702] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:05:49.812] Browser WARN    Image with src "/images/image-top.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+[00:17:31.272] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:33.488] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:17:33.488] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:17:33.488] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:19:41.528] Server  LOG     ✓ Compiled in 1379ms
+[00:19:48.261] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:19:51.726] Server  LOG     ✓ Compiled in 413ms
+[00:19:52.748] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:19:52.748] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:19:52.749] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:20:02.749] Server  LOG     ✓ Compiled in 709ms
+[00:20:04.463] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:13.140] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:20:13.140] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:20:13.140] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:20:37.121] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:49.311] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:23:49.418] Browser WARN    Image with src "/images/image-top.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
 Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:06:24.827] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:20:26.074] Server  LOG     ✓ Compiled in 682ms
+[00:25:13.246] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:29.506] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:49:29.801] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:49:29.802] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:49:29.802] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:49:35.313] Server  LOG     ✓ Compiled in 235ms
+[00:49:48.230] Server  LOG     ✓ Compiled in 168ms
+[00:50:27.424] Server  LOG     ✓ Compiled in 526ms
+[00:50:43.103] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:51:47.873] Server  LOG     ✓ Compiled in 466ms
+[00:52:04.972] Browser WARN    Image with src "http://localhost:3000/images/star-winny.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:52:04.972] Browser WARN    Image with src "http://localhost:3000/images/star-almond.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:52:04.972] Browser WARN    Image with src "http://localhost:3000/images/star-daou.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
